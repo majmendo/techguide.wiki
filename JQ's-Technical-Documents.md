@@ -7,4 +7,4 @@ How to Disable the Screen Notch on Google Pixel 3 phone
 
 ![Google Pixel 3 Notch](https://github.com/majmendo/techguide/blob/main/received_537169884225143.jpeg)
 
-[JQUITO](dsbzness@gmail.com)
+[Email Me](mailto:dsbzness@gmail.com)
