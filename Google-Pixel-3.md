@@ -1,0 +1,16 @@
+# How to hide the notch on your Google Pixel 3 phone screen
+## Overview
+
+![Google Pixel 3 Notch](https://github.com/majmendo/techguide/blob/ebf86a212c12e43e60092800d26aa3c94e4f5e89/Notch.png)
+
+## Follow these steps:
+1.  Go to System
+2.  Tap Advanced then go to Developer Options
+3.  Scroll down to Drawing
+4.  Tap Display Cutout
+5.  Select Hide.  
+6.  Wait for a few seconds before it removes the notch on your screen.
+
+### This is what you should see now.
+
+
