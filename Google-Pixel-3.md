@@ -12,5 +12,5 @@
 6.  Wait for a few seconds before it removes the notch on your screen.
 
 ### This is what you should see now.
-
+![Google Pixel 3 Notch](
 
