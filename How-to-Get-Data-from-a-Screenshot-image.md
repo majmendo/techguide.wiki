@@ -1,5 +1,5 @@
-# Table of Contents
-1.  [Google Pixel 3](#Google-Pixel-3)
+# How to get data from a Screenshot
+
 
 |Title| Page| Remarks|
 ---|---|---|
