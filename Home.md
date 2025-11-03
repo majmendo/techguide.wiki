@@ -1,3 +1,3 @@
 # Welcome to Techguide Wiki!
-### This is where I share my document writings about common technical issues that end users normally encounter in using mobile or pc apps.
-Hopefully, this page will be able to help people find a solution to some technical issues they have difficulties with.
+### Hi there! This is where I share my notes and write-ups about common technical issues people often face when using mobile or PC apps — along with some simple solutions that might help you fix them.
+You’ll also find my wireframe and prototype projects here, where I explore ideas for website and app designs. Feel free to browse around and see what I’ve been working on!
