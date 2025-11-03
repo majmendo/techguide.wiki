@@ -2,7 +2,6 @@
 
 * [Home](Home)
 * **Projects**
-  * [Projects](Projects)
   * **Wireframes**
     * [English Tutorial App Wireframe](English-Tutorial-App-Wireframe)
     * [Travel Website Wireframe](Travel-Website-Wireframe)
