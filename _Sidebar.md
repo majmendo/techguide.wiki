@@ -5,7 +5,7 @@
   * **Wireframes/Mockups/Prototypes**
     * [English Tutorial App Wireframe](English-Tutorial-App-Wireframe)
     * [Travel Website Wireframe](Travel-Website-Wireframe)
-* **Device and Gadget Fixes**
+* **Device Fixes**
   * [Google Pixel 3](Google-Pixel-3)
 * **How-to & Tutorials**
   * [How to Remove Extra Spaces in Word in One Go](How-to-Remove-Extra-Spaces-in-Word-in-One-Go)
