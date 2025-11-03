@@ -2,7 +2,7 @@
 
 * [Home](Home)
 * **Projects**
-  * **Wireframes**
+  * **Wireframes/Mockups/Prototypes**
     * [English Tutorial App Wireframe](English-Tutorial-App-Wireframe)
     * [Travel Website Wireframe](Travel-Website-Wireframe)
 * **Device Guides**
