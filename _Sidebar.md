@@ -9,3 +9,4 @@
   * [Google Pixel 3](Google-Pixel-3)
 * **How-to & Tutorials**
   * [How to Remove Extra Spaces in Word in One Go](How-to-Remove-Extra-Spaces-in-Word-in-One-Go)
+  * [How to create an eBook using Google Document]
