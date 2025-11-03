@@ -1,4 +1,5 @@
-### 🎥 Replacing Logitech H390 ear foams 
-Here’s a quick walkthrough: 
+### 🎥 Logitech Headphones ear foam replacement 
+Here’s a quick walkthrough:  
 
-[![Watch the video](https://studio.youtube.com/video/KTaETDZGCDQ/edit)
+[![Watch the video](https://youtu.be/KTaETDZGCDQ)
+
