@@ -1,0 +1,1 @@
+This page contains the wireframes for a website and mobile application projects I created, developed to define the overall structure, layout, and user flow prior to design and implementation. These wireframes serve as a foundation for aligning functionality with user experience goals and ensuring consistency across platforms.
