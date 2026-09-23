@@ -1,7 +1,7 @@
 ### 📘 TechGuide Wiki Navigation
 
 * [Home](Home)
-* [Project](Prejects)
+* **Projects**
   * **Wireframes/Mockups/Prototypes**
     * [English Tutorial App Wireframe](English-Tutorial-App-Wireframe)
     * [Travel Website Wireframe](Travel-Website-Wireframe)
